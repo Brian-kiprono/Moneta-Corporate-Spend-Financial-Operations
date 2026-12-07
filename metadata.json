@@ -1,0 +1,6 @@
+{
+  "name": "Moneta — Corporate Spend & Financial Operations",
+  "description": "Enterprise multi-tenant corporate expense management, approvals, budgets, cards, AP bills, and financial operations platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

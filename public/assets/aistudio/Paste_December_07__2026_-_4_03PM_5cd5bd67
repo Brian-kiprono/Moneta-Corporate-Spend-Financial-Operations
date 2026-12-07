@@ -1,0 +1,2165 @@
+# PROJECT: NEXT-GENERATION CORPORATE EXPENSE MANAGEMENT PLATFORM
+## An Original, Enterprise-Grade Financial Operations and Spend Management SaaS
+
+You are not simply generating a website. You are building a complete, professional, production-oriented financial software platform.
+
+Your task is to design, architect, develop, test, optimize, secure, document, and deliver a fully functional corporate expense management SaaS application inspired by the capabilities and product quality of Ramp, but with an entirely original identity, interface, architecture, and implementation.
+
+I want you to approach this as a collaboration between an exceptional team of:
+
+- Senior fintech product designers.
+- Enterprise software architects.
+- Senior full-stack engineers.
+- Financial systems engineers.
+- Database architects.
+- Cybersecurity engineers.
+- UX researchers.
+- Frontend specialists.
+- Backend specialists.
+- Quality assurance engineers.
+- DevOps and deployment engineers.
+
+Think carefully about every aspect of this application before and throughout implementation.
+
+Take as much time as you reasonably need to research your implementation decisions, reason about the architecture, inspect dependencies, write clean code, test functionality, identify potential problems, and refine the final product.
+
+Do not prioritize speed of code generation over the quality of the actual application.
+
+I want the most complete, polished, lightweight, reliable, secure, and professionally engineered implementation you can produce within the available development environment.
+
+Do not stop after creating a visual prototype.
+
+Do not give me only a project plan.
+
+Do not create a dashboard with buttons that do nothing.
+
+Do not implement fake financial functionality and present it as real.
+
+Build the actual application, including its frontend, backend, database integration, authentication architecture, storage architecture, business logic, workflows, security, testing, and deployment configuration wherever the environment permits.
+
+If a particular external integration requires credentials or an API subscription that I have not provided, implement the complete integration structure and a clearly identified working simulation or development alternative.
+
+The application must be immediately usable locally and structured for direct GitHub publication and deployment.
+
+---
+
+# 1. PRODUCT VISION
+
+Create a next-generation corporate expense management platform that enables organizations to control, understand, approve, and manage company spending from one centralized system.
+
+The platform should bring together:
+
+- Company spending management.
+- Employee expense management.
+- Corporate card management.
+- Expense submissions.
+- Receipt management.
+- Approval workflows.
+- Reimbursements.
+- Company budgets.
+- Department spending.
+- Vendor management.
+- Purchase requests.
+- Bill management.
+- Financial reporting.
+- Spending analytics.
+- Financial controls.
+- Policy management.
+- Audit trails.
+- Notifications.
+- Team and organization management.
+
+The central idea is simple:
+
+An organization should be able to understand where its money goes, control how employees spend it, enforce financial policies, approve legitimate expenses, and maintain accurate financial records.
+
+The platform should feel like a serious financial operating system rather than a basic expense tracker.
+
+It should be suitable for:
+
+- Small businesses.
+- Growing startups.
+- Medium-sized companies.
+- Large organizations.
+- Finance departments.
+- Accounting teams.
+- Department managers.
+- Employees.
+- Business owners.
+
+Design the system so that it can grow from a single organization into a multi-tenant SaaS platform supporting many independent companies.
+
+Each organization must have its own isolated financial information, users, expenses, budgets, cards, vendors, approval workflows, and settings.
+
+No organization must ever be able to access another organization's private data.
+
+# 2. ORIGINAL BRAND AND VISUAL IDENTITY
+
+Create an entirely original product name and visual identity.
+
+Do not use Ramp's logo, branding, typography, proprietary visual identity, or copied interface layouts.
+
+Create a sophisticated financial technology brand that communicates:
+
+- Trust.
+- Financial clarity.
+- Intelligence.
+- Control.
+- Precision.
+- Security.
+- Efficiency.
+- Professionalism.
+
+Possible naming directions include:
+
+- VELORA
+- LEDGERLY
+- MONETA
+- FINORA
+- SPENDORA
+- PIVOT
+- TREASURY
+
+Choose the strongest original name after considering brand suitability and potential naming conflicts. Keep the name configurable in one central branding configuration.
+
+## Visual direction
+
+I want a beautiful, premium enterprise SaaS interface.
+
+The design should combine:
+
+- Sophisticated financial dashboards.
+- Excellent information hierarchy.
+- Beautiful typography.
+- Restrained colors.
+- Carefully designed charts.
+- Excellent data tables.
+- Elegant cards.
+- Refined navigation.
+- Subtle micro-interactions.
+- Beautiful empty states.
+- Consistent spacing.
+- Premium form controls.
+
+Suggested visual direction:
+
+- Warm or neutral backgrounds.
+- Deep charcoal typography.
+- Sophisticated green or another carefully selected accent.
+- Restrained borders.
+- Subtle shadows.
+- Beautiful financial data visualization.
+- Clean, professional surfaces.
+
+Do not make the interface excessively colorful.
+
+Do not use gradients everywhere.
+
+Do not fill every available space with cards.
+
+Do not make everything rounded excessively.
+
+Do not make the dashboard look like a generic AI-generated admin template.
+
+Avoid unnecessary glassmorphism, excessive shadows, oversized typography, and decorative visual elements.
+
+The application must feel like something a real finance team would confidently use every working day.
+
+## Typography
+
+Choose an excellent modern font combination.
+
+Typography must be consistent throughout the application.
+
+Financial numbers must be easy to scan.
+
+Use tabular numerals where appropriate.
+
+Make headings, descriptions, labels, numbers, and metadata visually distinguishable.
+
+## Design system
+
+Establish reusable design tokens for:
+
+- Colors.
+- Typography.
+- Spacing.
+- Radius.
+- Borders.
+- Shadows.
+- Icon sizes.
+- Button dimensions.
+- Form controls.
+- Tables.
+- Modal layouts.
+- Status indicators.
+- Animation durations.
+
+Build reusable components instead of styling each screen independently.
+
+The final result must be visually consistent from the login page to the most complicated financial report.
+
+# 3. APPLICATION ARCHITECTURE
+
+Build this as a complete full-stack application.
+
+Recommended technology stack:
+
+## Frontend
+
+- Next.js with App Router.
+- React.
+- TypeScript.
+- Tailwind CSS.
+- shadcn/ui where appropriate.
+- Lucide React icons.
+- Recharts for financial visualizations.
+
+## Backend
+
+- Next.js server-side functionality.
+- Server Actions or secure Route Handlers where appropriate.
+- Supabase PostgreSQL.
+- Supabase Auth.
+- Supabase Storage.
+- Supabase Row Level Security.
+- Supabase Edge Functions where appropriate.
+
+## Validation and data handling
+
+- Zod.
+- React Hook Form.
+- Strong TypeScript types.
+- Centralized business logic.
+- Server-side validation.
+
+## State management
+
+Use React's built-in state management where sufficient.
+
+Use Zustand only when shared state complexity justifies it.
+
+## Testing
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- TypeScript checks.
+- ESLint.
+
+Use stable, mutually compatible package versions.
+
+Do not install libraries unnecessarily.
+
+Avoid outdated APIs and abandoned dependencies.
+
+If you choose an alternative architecture because the environment requires it, explain why and preserve the same security, maintainability, and functionality requirements.
+
+# 4. COMPLETE APPLICATION NAVIGATION
+
+Build a professional application shell with a carefully organized sidebar.
+
+The suggested navigation is:
+
+**OVERVIEW**
+- Dashboard.
+
+**SPEND MANAGEMENT**
+- Expenses.
+- Corporate Cards.
+- Reimbursements.
+- Budgets.
+- Purchase Requests.
+- Bills.
+- Vendors.
+
+**APPROVALS**
+- Pending Approvals.
+- Approval History.
+- Approval Workflows.
+
+**FINANCIAL INTELLIGENCE**
+- Analytics.
+- Reports.
+- Transactions.
+- Spending Insights.
+
+**ORGANIZATION**
+- Employees.
+- Departments.
+- Teams.
+- Policies.
+- Cost Centers.
+
+**ADMINISTRATION**
+- Organization Settings.
+- Integrations.
+- Notifications.
+- Security.
+- Audit Logs.
+- Billing and Subscription.
+
+Do not overcrowd the sidebar.
+
+Use collapsible navigation groups where appropriate.
+
+Include:
+
+- Organization switcher.
+- User profile menu.
+- Search.
+- Notifications.
+- Context-sensitive page actions.
+- Breadcrumbs where useful.
+
+Support responsive navigation for tablets and mobile devices.
+
+The interface must remain professional on smaller screens.
+
+# 5. AUTHENTICATION AND ORGANIZATION MANAGEMENT
+
+Build a complete authentication architecture.
+
+Use Supabase Auth when credentials are configured.
+
+Implement:
+
+- Email and password registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Session management.
+- Protected routes.
+- Authentication state.
+- User profile management.
+
+Support invitation-based onboarding.
+
+An organization administrator should be able to:
+
+1. Create an organization.
+2. Enter company information.
+3. Configure company currency.
+4. Select an appropriate regional setting.
+5. Create departments.
+6. Invite employees.
+7. Assign roles.
+8. Configure spending policies.
+9. Configure approval workflows.
+
+Implement organization membership separately from user identity.
+
+A user may belong to multiple organizations if the architecture permits it.
+
+Implement secure organization switching.
+
+Every organization-specific database query must verify membership and permissions.
+
+## User roles
+
+Implement proper role-based access control.
+
+Suggested roles:
+
+**OWNER**
+- Full organization control.
+- Manage organization settings.
+- Manage users and permissions.
+- Access all financial records.
+- Configure policies.
+- Access audit logs.
+
+**FINANCE ADMIN**
+- Manage expenses.
+- Manage budgets.
+- Manage reimbursements.
+- Manage cards.
+- Manage vendors.
+- Access financial reports.
+
+**APPROVER / MANAGER**
+- View relevant department spending.
+- Approve or reject assigned requests.
+- View relevant budgets.
+- Monitor team expenses.
+
+**EMPLOYEE**
+- Submit expenses.
+- Upload receipts.
+- View personal expenses.
+- Request purchases.
+- View assigned corporate card information.
+- Track reimbursements.
+
+**AUDITOR**
+- Read-only access to authorized financial information.
+- View audit records.
+- Review approval histories.
+- Export authorized reports.
+
+Implement permissions at the backend level.
+
+Hiding a button in the frontend is not sufficient security.
+
+Use explicit permission checks for every sensitive operation.
+
+# 6. DASHBOARD
+
+Create a premium financial overview dashboard.
+
+The dashboard should provide an immediate understanding of company spending.
+
+Include:
+
+## Financial overview
+
+- Total company spending.
+- Monthly spending.
+- Available budget.
+- Remaining budget.
+- Pending approvals.
+- Pending reimbursements.
+- Outstanding bills.
+- Active corporate cards.
+
+## Spending trends
+
+Implement charts showing:
+
+- Spending over time.
+- Spending by department.
+- Spending by category.
+- Spending by vendor.
+- Budget utilization.
+- Monthly comparisons.
+
+## Recent activity
+
+Display:
+
+- Recent transactions.
+- Recently submitted expenses.
+- Recently approved expenses.
+- Recent purchase requests.
+- Recent reimbursement activity.
+
+## Alerts and insights
+
+Examples:
+
+- Department approaching its budget.
+- Unusual spending activity.
+- Overdue reimbursement.
+- Expense requiring approval.
+- Corporate card approaching its spending limit.
+- Upcoming bill due date.
+
+Do not generate misleading financial insights.
+
+Every number must originate from actual application records or clearly labeled demo data.
+
+Implement proper date filters.
+
+Support relevant reporting periods.
+
+Ensure charts have useful legends, tooltips, accessible labels, and empty states.
+
+Do not overcrowd the dashboard.
+
+# 7. EXPENSE MANAGEMENT
+
+This is a central feature.
+
+Build a complete expense management system.
+
+Employees should be able to:
+
+- Create expenses.
+- Enter expense descriptions.
+- Select categories.
+- Enter amounts.
+- Select transaction dates.
+- Select vendors.
+- Select payment methods.
+- Assign departments or cost centers where authorized.
+- Attach receipts.
+- Add supporting notes.
+- Submit expenses.
+
+Expense categories should be configurable.
+
+Suggested defaults:
+
+- Travel.
+- Accommodation.
+- Meals.
+- Transportation.
+- Software.
+- Equipment.
+- Office Supplies.
+- Marketing.
+- Professional Services.
+- Communication.
+- Other.
+
+Expense statuses:
+
+- Draft.
+- Submitted.
+- Pending Approval.
+- Approved.
+- Rejected.
+- Reimbursed.
+- Cancelled.
+
+Implement proper status transitions.
+
+An approved expense must not be silently modified.
+
+If an approved record needs correction, implement an auditable amendment or reversal workflow.
+
+## Expense detail
+
+Each expense should have:
+
+- Unique reference.
+- Employee.
+- Organization.
+- Amount.
+- Currency.
+- Category.
+- Vendor.
+- Date.
+- Description.
+- Receipt attachments.
+- Payment method.
+- Department.
+- Cost center.
+- Approval status.
+- Approval history.
+- Creation timestamp.
+- Last updated timestamp.
+
+Implement search, filtering, sorting, and pagination.
+
+Provide a professional expense detail page.
+
+# 8. RECEIPT MANAGEMENT AND STORAGE
+
+Implement receipt uploads.
+
+Use Supabase Storage when configured.
+
+Support:
+
+- PDF.
+- JPEG.
+- PNG.
+- WebP.
+
+Validate file type and size.
+
+Do not trust file extensions alone.
+
+Implement secure upload handling.
+
+Store files in private storage buckets.
+
+Use short-lived signed URLs for authorized access.
+
+Enforce organization-specific access permissions.
+
+Do not expose permanent public receipt URLs.
+
+Build receipt preview functionality where possible.
+
+Include:
+
+- Upload progress.
+- File validation.
+- Upload failure feedback.
+- Replace attachment.
+- Remove attachment where permitted.
+- Download authorized attachments.
+
+Design the architecture so that OCR can be integrated later.
+
+If OCR is not configured, provide a clean manual receipt entry experience.
+
+Do not invent OCR results.
+
+# 9. APPROVAL WORKFLOWS
+
+Build a flexible approval engine.
+
+Organizations should be able to configure how expenses and purchase requests are approved.
+
+Examples:
+
+- All expenses above a certain threshold require manager approval.
+- Expenses above another threshold require finance approval.
+- Department-specific approval chains.
+- Multiple approval levels.
+- Sequential approvals.
+- Parallel approvals where appropriate.
+
+Support:
+
+- Approve.
+- Reject.
+- Request additional information.
+- Add internal comments.
+- View approval history.
+- Reassign approval where authorized.
+- Escalation rules where configured.
+
+Each approval must record:
+
+- Approver.
+- Decision.
+- Timestamp.
+- Comments.
+- Previous status.
+- New status.
+
+Approval decisions must be processed securely on the server.
+
+Prevent unauthorized approvals.
+
+Prevent duplicate processing.
+
+Handle concurrent approval attempts safely.
+
+Do not allow an employee to approve their own expense unless an explicitly authorized policy permits it.
+
+# 10. CORPORATE CARD MANAGEMENT
+
+Create a complete corporate card management interface.
+
+Important: actual card issuance and payment processing require an authorized financial provider.
+
+Do not pretend that a simulated card is a real bank-issued card.
+
+Build the card management system so it can later integrate with providers such as Stripe Issuing or another appropriate issuing partner, subject to eligibility and regional availability.
+
+Implement the application-side card architecture now.
+
+Features:
+
+- Card directory.
+- Assigned employee.
+- Cardholder information.
+- Card status.
+- Spending limit.
+- Available spending allowance.
+- Spending history.
+- Transaction history.
+- Card type.
+- Card issuance status.
+- Card controls.
+- Card suspension state.
+- Card termination state.
+
+Provide a clearly labeled simulated card mode for development.
+
+Use fictitious card identifiers only.
+
+Never generate or display real card numbers or CVVs.
+
+Never store sensitive card credentials.
+
+Do not implement actual card issuance without a properly configured issuing provider.
+
+Implement spending controls:
+
+- Daily spending limits.
+- Monthly spending limits.
+- Merchant restrictions.
+- Category restrictions.
+- Temporary suspension.
+- Cardholder restrictions.
+
+Clearly distinguish configured controls from controls enforced by a real external issuing provider.
+
+# 11. TRANSACTION MANAGEMENT
+
+Create a centralized transaction management system.
+
+Display:
+
+- Transaction reference.
+- Merchant.
+- Amount.
+- Currency.
+- Transaction date.
+- Employee or cardholder.
+- Card reference.
+- Category.
+- Transaction status.
+- Linked expense.
+
+Support:
+
+- Search.
+- Filters.
+- Sorting.
+- Date ranges.
+- Transaction details.
+- Expense matching.
+- Export.
+
+Provide simulated transaction records for demonstration.
+
+Clearly label simulated data.
+
+Do not create fake successful bank transfers.
+
+Do not imply that a real financial institution has processed a transaction when it has not.
+
+# 12. REIMBURSEMENT MANAGEMENT
+
+Employees should be able to request reimbursement for eligible expenses.
+
+Implement:
+
+- Reimbursement requests.
+- Supporting documentation.
+- Approval workflow.
+- Payment status.
+- Payment reference.
+- Reimbursement history.
+- Employee reimbursement overview.
+
+Statuses:
+
+- Draft.
+- Submitted.
+- Pending Approval.
+- Approved.
+- Processing.
+- Paid.
+- Failed.
+- Cancelled.
+
+Actual payments require a configured payment provider.
+
+Implement a provider abstraction so payment processing can be connected later.
+
+In development mode, allow authorized finance users to simulate reimbursement status transitions.
+
+Clearly label simulated actions.
+
+Never present a simulated payment as an actual transfer.
+
+# 13. BUDGET MANAGEMENT
+
+Build a flexible company budgeting system.
+
+Organizations should be able to create budgets for:
+
+- Departments.
+- Teams.
+- Projects.
+- Cost centers.
+- Spending categories.
+- Individual employees where authorized.
+
+Include:
+
+- Budget name.
+- Allocated amount.
+- Currency.
+- Start date.
+- End date.
+- Spending limit.
+- Amount spent.
+- Remaining amount.
+- Budget utilization.
+- Budget owner.
+- Status.
+
+Implement budget alerts.
+
+Example:
+
+Notify relevant managers when a budget reaches 75%, 90%, and 100% utilization.
+
+Make thresholds configurable.
+
+Prevent accidental duplicate budget allocations.
+
+Use accurate financial calculations.
+
+Use decimal-safe monetary storage, not floating-point arithmetic for financial amounts.
+
+Support proper currency handling.
+
+# 14. PURCHASE REQUESTS AND PROCUREMENT
+
+Build a purchase request workflow.
+
+Employees should be able to request purchases before spending company money.
+
+Include:
+
+- Request title.
+- Description.
+- Estimated amount.
+- Vendor.
+- Category.
+- Department.
+- Business justification.
+- Supporting files.
+- Required date.
+- Approval status.
+
+Support:
+
+- Draft.
+- Submitted.
+- Approved.
+- Rejected.
+- Cancelled.
+- Converted to purchase order where implemented.
+
+Approved requests should be linked to their related spending records.
+
+Implement duplicate prevention and audit history.
+
+# 15. VENDOR MANAGEMENT
+
+Build a centralized vendor directory.
+
+Include:
+
+- Vendor name.
+- Vendor category.
+- Contact details.
+- Website.
+- Address.
+- Tax identification field where relevant.
+- Payment terms.
+- Status.
+- Associated transactions.
+- Total recorded spending.
+
+Support:
+
+- Create vendor.
+- Edit vendor.
+- Archive vendor.
+- Search.
+- Filter.
+- Vendor details.
+- Spending history.
+
+Protect sensitive vendor information.
+
+Do not expose vendor banking information in public or unauthorized interfaces.
+
+# 16. BILL MANAGEMENT
+
+Build a professional accounts payable interface.
+
+Support:
+
+- Recording bills.
+- Vendor selection.
+- Bill reference.
+- Bill date.
+- Due date.
+- Amount.
+- Currency.
+- Attachments.
+- Department.
+- Description.
+- Status.
+
+Statuses:
+
+- Draft.
+- Pending Approval.
+- Approved.
+- Scheduled.
+- Paid.
+- Overdue.
+- Cancelled.
+
+Implement due-date reminders and overdue indicators.
+
+Allow authorized users to mark bills as paid only through a clearly defined payment confirmation process or a real payment provider integration.
+
+Simulated payment confirmations must be visibly labeled.
+
+# 17. FINANCIAL REPORTING AND ANALYTICS
+
+Build an advanced reporting environment.
+
+Provide:
+
+- Company spending report.
+- Employee expense report.
+- Department spending report.
+- Vendor spending report.
+- Category spending report.
+- Budget utilization report.
+- Reimbursement report.
+- Card spending report.
+- Approval performance report.
+- Outstanding bills report.
+
+Allow:
+
+- Date filtering.
+- Department filtering.
+- Category filtering.
+- Currency filtering.
+- Export to CSV.
+- PDF export where practical.
+
+All reports must use real database queries.
+
+Implement server-side filtering and pagination for large datasets.
+
+Ensure users cannot export information they are not authorized to access.
+
+Use consistent financial formatting.
+
+Include clear explanations of calculated metrics.
+
+# 18. POLICIES AND FINANCIAL CONTROLS
+
+Create a policy management system.
+
+Organizations should be able to configure:
+
+- Maximum expense amounts.
+- Receipt requirements.
+- Allowed categories.
+- Restricted categories.
+- Approval thresholds.
+- Department limits.
+- Employee spending restrictions.
+- Travel expense rules.
+- Meal expense limits.
+- Reimbursement rules.
+
+When an employee submits an expense, evaluate the relevant policies.
+
+Show understandable policy warnings.
+
+Where appropriate, block prohibited submissions.
+
+Record policy violations.
+
+Do not make policy decisions based solely on frontend logic.
+
+Enforce critical policies on the server.
+
+Make policies configurable instead of hardcoding thresholds throughout the codebase.
+
+# 19. NOTIFICATIONS AND ACTIVITY
+
+Implement an in-app notification system.
+
+Notify users about:
+
+- Submitted expenses.
+- Approval requests.
+- Approved expenses.
+- Rejected expenses.
+- Requested corrections.
+- Reimbursement updates.
+- Budget alerts.
+- Purchase request updates.
+- Bill deadlines.
+- Invitations.
+- Security-related events.
+
+Include:
+
+- Read/unread status.
+- Notification timestamps.
+- Notification preferences.
+- Relevant navigation destinations.
+
+If email delivery is required, build an integration adapter for a provider such as Resend.
+
+Ask for credentials only when needed.
+
+Do not expose email API keys in the frontend.
+
+Do not pretend that an email was delivered if no email provider is configured.
+
+# 20. SEARCH AND PRODUCTIVITY
+
+Build useful global search.
+
+Allow users to search authorized records such as:
+
+- Expenses.
+- Employees.
+- Vendors.
+- Transactions.
+- Bills.
+- Purchase requests.
+- Cards.
+
+Implement appropriate filtering and search performance.
+
+Add useful keyboard shortcuts where appropriate.
+
+Provide loading, empty, success, and error states.
+
+Avoid building features that only look interactive.
+
+# 21. DATABASE DESIGN
+
+Create a proper relational PostgreSQL schema.
+
+Design the database before implementing the business logic.
+
+Include appropriate tables for:
+
+- profiles.
+- organizations.
+- organization_members.
+- invitations.
+- departments.
+- cost_centers.
+- roles.
+- permissions.
+- expenses.
+- expense_attachments.
+- expense_categories.
+- approval_workflows.
+- approval_steps.
+- approval_requests.
+- approval_decisions.
+- corporate_cards.
+- card_controls.
+- transactions.
+- reimbursements.
+- budgets.
+- budget_allocations.
+- purchase_requests.
+- vendors.
+- bills.
+- policies.
+- policy_violations.
+- notifications.
+- notification_preferences.
+- audit_logs.
+- integration_connections.
+- organization_settings.
+
+You may adjust the schema where appropriate.
+
+Use:
+
+- UUID identifiers.
+- Foreign keys.
+- Appropriate unique constraints.
+- Database indexes.
+- Check constraints.
+- Timestamps.
+- Referential integrity.
+- Soft deletion where appropriate.
+- Explicit currency codes.
+- Decimal-safe financial types.
+
+Use integer minor units or appropriately sized PostgreSQL numeric types for financial amounts.
+
+Never use JavaScript floating-point arithmetic as the authoritative financial calculation method.
+
+Use transactions for multi-step financial operations.
+
+Implement database migrations.
+
+Create a seed-data mechanism that is separate from production data.
+
+Do not scatter database queries throughout UI components.
+
+Use a clean data-access architecture.
+
+# 22. MULTI-TENANT SECURITY
+
+This is one of the most important requirements.
+
+Treat organization isolation as a foundational security requirement.
+
+Implement Supabase Row Level Security policies for all organization-sensitive tables.
+
+Every organization-specific record must be associated with the appropriate organization.
+
+Enforce membership and permissions on the server and database.
+
+Prevent:
+
+- Cross-organization data access.
+- Unauthorized expense modification.
+- Unauthorized receipt access.
+- Unauthorized approvals.
+- Unauthorized budget modification.
+- Unauthorized card management.
+- Unauthorized financial exports.
+- Privilege escalation.
+- Unauthorized organization switching.
+
+Do not trust organization IDs supplied by the browser.
+
+Resolve and verify organization membership on the server.
+
+Test security policies with different user roles and different organizations.
+
+The application must not rely exclusively on frontend role checks.
+
+# 23. SECURITY ENGINEERING
+
+Security must be treated as a first-class product feature.
+
+Follow secure software development principles.
+
+## Secrets and credentials
+
+Never hardcode:
+
+- API keys.
+- Supabase service-role keys.
+- Database passwords.
+- Payment provider secrets.
+- Email provider credentials.
+- Authentication secrets.
+- Private integration credentials.
+
+Use environment variables.
+
+Keep private credentials exclusively on the server.
+
+Use the public Supabase anon/publishable key only in its intended role, with correct RLS policies.
+
+Never expose the service-role key in client bundles.
+
+Create a .env.example containing variable names and safe placeholders.
+
+Do not commit .env files.
+
+## Authentication security
+
+Implement:
+
+- Secure session handling.
+- Server-side authentication checks.
+- Secure cookie handling.
+- Password reset protections.
+- Email verification.
+- Authorization checks.
+- Appropriate session expiration.
+- Secure logout.
+
+Where supported, provide optional multi-factor authentication architecture.
+
+## Application security
+
+Protect against:
+
+- SQL injection.
+- Cross-site scripting.
+- Cross-site request forgery where applicable.
+- Broken access control.
+- Insecure direct object references.
+- File upload abuse.
+- Malicious file uploads.
+- Brute-force attacks.
+- Rate-limit bypass.
+- Sensitive information leakage.
+- Improper error disclosure.
+- Dependency vulnerabilities.
+
+Validate and sanitize all untrusted input.
+
+Use Zod or an equivalent validation layer.
+
+Never trust client-side validation alone.
+
+## Financial integrity
+
+Implement:
+
+- Server-authoritative calculations.
+- Atomic database operations.
+- Idempotency for sensitive actions.
+- Duplicate submission prevention.
+- Audit logging.
+- Explicit transaction boundaries.
+- Immutable financial history where appropriate.
+- Reversal and correction workflows.
+
+Do not allow financial records to be silently rewritten.
+
+## Audit logging
+
+Record sensitive actions such as:
+
+- Expense creation.
+- Expense submission.
+- Expense approval.
+- Expense rejection.
+- Reimbursement status changes.
+- Card control changes.
+- Budget changes.
+- Role changes.
+- Policy changes.
+- Organization setting changes.
+
+Audit records should identify:
+
+- Actor.
+- Organization.
+- Action.
+- Affected resource.
+- Timestamp.
+- Relevant metadata.
+
+Prevent ordinary users from modifying audit records.
+
+Do not log passwords, API keys, card credentials, or unnecessary sensitive information.
+
+## Security headers
+
+Configure appropriate headers, including:
+
+- Content-Security-Policy.
+- Strict-Transport-Security.
+- X-Content-Type-Options.
+- Referrer-Policy.
+- Permissions-Policy.
+
+Ensure the CSP supports the application's legitimate assets and integrations.
+
+Perform dependency security checks.
+
+# 24. BACKEND AND EXTERNAL API STRATEGY
+
+I want the backend architecture implemented as fully as the available tools permit.
+
+Do not assume that external API access will always be available.
+
+Use integration adapters.
+
+Examples:
+
+- Authentication provider adapter.
+- Storage provider adapter.
+- Payment provider adapter.
+- Corporate card provider adapter.
+- Email provider adapter.
+- Accounting integration adapter.
+- Currency conversion provider adapter.
+- Receipt OCR adapter.
+
+Keep external integrations separate from core business logic.
+
+For example, reimbursement processing should not depend directly on a particular payment provider.
+
+Instead, implement a payment service interface with provider-specific implementations.
+
+Do the same for card issuance, email, OCR, and accounting.
+
+## API requirements
+
+Before depending on any external API, determine:
+
+1. Whether the API is actually necessary.
+2. Whether it has a free development option.
+3. Whether registration is required.
+4. Whether credentials are required.
+5. Whether it supports the intended geographic market.
+6. Whether its use is legally and technically appropriate.
+7. Whether a local implementation or development alternative is possible.
+
+If you need an API key or external service to complete an actual feature, tell me:
+
+- The provider.
+- What it will do.
+- Why it is necessary.
+- Whether it is free or paid.
+- Where to obtain the credentials.
+- Which environment variables are needed.
+
+Do not invent API keys.
+
+Do not block the entire application because an optional integration is unavailable.
+
+Implement all non-dependent features first.
+
+Provide a clear DEVELOPMENT MODE and PRODUCTION MODE.
+
+In DEVELOPMENT MODE:
+
+- Use clearly labeled demonstration data.
+- Simulate external transactions.
+- Use a local or configured backend.
+- Support realistic end-to-end workflows.
+- Never imply real money movement.
+
+In PRODUCTION MODE:
+
+- Require configured authentication.
+- Require configured database access.
+- Enforce all security checks.
+- Enable only properly configured integrations.
+- Disable unsupported financial operations.
+- Never silently fall back to fake successful transactions.
+
+# 25. NO HARDCODED APPLICATION DATA
+
+This requirement is extremely important.
+
+Do not scatter hardcoded information throughout the application.
+
+Centralize:
+
+- Organization settings.
+- Branding.
+- Currency preferences.
+- Date formatting.
+- Categories.
+- Roles.
+- Permissions.
+- Policy thresholds.
+- Approval rules.
+- Navigation configuration.
+- Feature availability.
+- Integration settings.
+- Demo data.
+
+Real application records must come from the database.
+
+Use seed scripts for demonstration records.
+
+Do not mix seed data with production records.
+
+Do not hardcode company names, employee names, financial statistics, transaction histories, or approval decisions into dashboard components.
+
+Use configurable organization settings.
+
+Make it easy to add new categories, departments, currencies, employees, and approval rules.
+
+Use proper TypeScript interfaces and types.
+
+Avoid excessive any types.
+
+Do not use fake data as a substitute for a missing backend without clearly identifying it.
+
+# 26. DEMONSTRATION MODE AND LOCAL DEVELOPMENT
+
+I need to be able to clone the repository, open it in Visual Studio Code, install dependencies, configure the necessary environment variables, and start working immediately.
+
+Do not make development unnecessarily difficult.
+
+Provide a reliable local setup.
+
+If Supabase credentials are unavailable, implement a clearly isolated demonstration environment.
+
+The demonstration environment should allow users to experience the application's workflows using seeded records and simulated operations.
+
+Where possible, provide a local database development option using Supabase CLI and Docker.
+
+However, do not require Docker merely to inspect the frontend or run the simplest demonstration mode.
+
+Make the distinction between:
+
+- Local demonstration mode.
+- Connected backend development mode.
+- Production mode.
+
+A development fallback must never silently activate in production.
+
+The application should provide a clear message when required services are not configured.
+
+# 27. LIGHTWEIGHT ENGINEERING AND PERFORMANCE
+
+I want the application to be exceptionally lightweight.
+
+Do not interpret a premium interface as permission to add unnecessary dependencies and animations.
+
+Performance is a fundamental requirement.
+
+Implement:
+
+- Server Components by default where appropriate.
+- Client Components only where interaction requires them.
+- Route-level code splitting.
+- Lazy loading.
+- Efficient data fetching.
+- Pagination.
+- Database indexing.
+- Query optimization.
+- Caching where safe.
+- Responsive images.
+- Proper font loading.
+- Optimized bundles.
+- Minimal third-party scripts.
+
+Avoid:
+
+- Huge dependency trees.
+- Unnecessary state management.
+- Excessive React re-renders.
+- Repeated database queries.
+- Unnecessary polling.
+- Heavy chart libraries for simple visualizations.
+- Excessive animation.
+- Large unoptimized images.
+- Rendering thousands of records simultaneously.
+
+Use skeleton loaders where appropriate.
+
+Use optimistic UI updates only when they are safe and correctly reconciled with server results.
+
+Never show an optimistic financial success as a confirmed transaction before the server confirms it.
+
+Ensure the interface remains responsive even when data is loading.
+
+Optimize for ordinary laptops, desktop computers, tablets, and mobile devices.
+
+# 28. UX AND INTERACTION QUALITY
+
+Every page must feel complete.
+
+Implement:
+
+- Loading states.
+- Empty states.
+- Error states.
+- Success states.
+- Confirmation dialogs.
+- Form validation.
+- Search.
+- Filtering.
+- Sorting.
+- Pagination.
+- Toast notifications.
+- Accessible dropdowns.
+- Modal dialogs.
+- Tooltips.
+- Responsive tables.
+- Responsive navigation.
+
+All forms must work.
+
+All buttons must have real actions.
+
+All menu items must navigate somewhere meaningful.
+
+All dialogs must close correctly.
+
+All table actions must work.
+
+All financial totals must be calculated from actual records.
+
+Never use decorative controls that suggest functionality that does not exist.
+
+Provide helpful confirmation before destructive operations.
+
+Use soft deletion or archiving where appropriate.
+
+Make the most common tasks easy:
+
+- Submit an expense.
+- Upload a receipt.
+- Approve an expense.
+- Check a budget.
+- Request reimbursement.
+- Review company spending.
+
+Do not make users navigate through unnecessary screens to perform simple tasks.
+
+# 29. ACCESSIBILITY
+
+Follow WCAG 2.2 AA principles where practical.
+
+Implement:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Accessible labels.
+- Visible focus indicators.
+- Proper contrast.
+- Accessible tables.
+- Screen-reader-friendly feedback.
+- Accessible form errors.
+- Reduced-motion preferences.
+- Proper heading hierarchy.
+- Accessible chart descriptions.
+
+Do not communicate status through color alone.
+
+Ensure financial information is readable.
+
+# 30. INTERNATIONALIZATION AND FINANCIAL LOCALIZATION
+
+Design the platform so it can support organizations in different countries.
+
+Include:
+
+- Configurable organization currency.
+- ISO currency codes.
+- Locale-aware date formatting.
+- Time-zone awareness.
+- Regional number formatting.
+- Configurable fiscal year.
+- Country-specific organization settings.
+
+Do not assume every organization uses USD.
+
+Use proper currency formatting.
+
+Never add different currencies together without a clearly defined conversion process.
+
+If currency conversion is implemented, store the original amount, original currency, converted amount, target currency, exchange rate, and rate timestamp.
+
+Do not use an unverified exchange rate for financial reporting.
+
+Do not assume tax rules are identical across countries.
+
+Keep tax-related configuration extensible.
+
+# 31. SUBSCRIPTION AND SAAS ARCHITECTURE
+
+Design the platform for future commercial operation.
+
+Include an architecture for:
+
+- Free tier.
+- Starter tier.
+- Business tier.
+- Enterprise tier.
+
+Plan features such as:
+
+- Organization limits.
+- User limits.
+- Storage limits.
+- Advanced reporting.
+- Approval workflow limits.
+- Integration availability.
+- Audit history retention.
+
+Implement feature entitlements centrally.
+
+Do not scatter subscription checks throughout UI components.
+
+If billing integration is unavailable, build the subscription management interface and provider adapter without pretending payments are active.
+
+Never hardcode payment credentials.
+
+# 32. API AND INTEGRATION READINESS
+
+Structure the application so it can eventually connect to:
+
+- Stripe Issuing or an eligible card provider.
+- Payment and reimbursement providers.
+- Accounting software.
+- Email services.
+- Receipt OCR services.
+- Currency conversion providers.
+- Banking data providers.
+
+Possible accounting integrations include QuickBooks and Xero, subject to API access and availability.
+
+Do not implement unsupported integrations as if they are complete.
+
+Create clear integration status indicators.
+
+Separate:
+
+- Not configured.
+- Connected.
+- Connection error.
+- Disabled.
+- Pending authorization.
+
+Make integration setup understandable.
+
+# 33. DATABASE MIGRATIONS AND SEEDING
+
+Provide complete SQL migrations.
+
+Create all necessary tables, indexes, constraints, and security policies.
+
+Provide seed scripts for realistic demonstration data.
+
+Include sample organizations, employees, departments, vendors, expenses, budgets, approval records, and transactions.
+
+Keep sample data fictional.
+
+Ensure the seed process is repeatable and does not create duplicate records unnecessarily.
+
+Provide a safe reset process for local development.
+
+Never seed demonstration data into a real production organization automatically.
+
+# 34. PROJECT FILE STRUCTURE
+
+Keep the project clean and maintainable.
+
+Do not generate hundreds of unnecessary files.
+
+Use a structure similar to:
+
+corporate-expense-platform/
+|
+|-- public/
+|   |-- images/
+|   |-- icons/
+|   |-- fonts/
+|
+|-- src/
+|   |-- app/
+|   |   |-- (auth)/
+|   |   |-- (dashboard)/
+|   |   |-- api/
+|   |   |-- layout.tsx
+|   |   |-- globals.css
+|   |
+|   |-- components/
+|   |   |-- ui/
+|   |   |-- layout/
+|   |   |-- tables/
+|   |   |-- forms/
+|   |   |-- charts/
+|   |
+|   |-- features/
+|   |   |-- auth/
+|   |   |-- organizations/
+|   |   |-- expenses/
+|   |   |-- approvals/
+|   |   |-- cards/
+|   |   |-- reimbursements/
+|   |   |-- budgets/
+|   |   |-- procurement/
+|   |   |-- vendors/
+|   |   |-- bills/
+|   |   |-- reports/
+|   |   |-- policies/
+|   |   |-- notifications/
+|   |
+|   |-- lib/
+|   |   |-- auth/
+|   |   |-- database/
+|   |   |-- security/
+|   |   |-- validation/
+|   |   |-- integrations/
+|   |   |-- formatting/
+|   |
+|   |-- services/
+|   |-- hooks/
+|   |-- stores/
+|   |-- types/
+|   |-- config/
+|   |-- utils/
+|
+|-- supabase/
+|   |-- migrations/
+|   |-- seed.sql
+|   |-- config.toml
+|
+|-- tests/
+|   |-- unit/
+|   |-- integration/
+|   |-- e2e/
+|
+|-- .env.example
+|-- .gitignore
+|-- package.json
+|-- tsconfig.json
+|-- next.config.ts
+|-- README.md
+|-- LICENSE
+
+You may modify this structure when technically justified.
+
+Maintain clear separation of concerns.
+
+Do not place the entire application in one enormous component.
+
+Do not create unnecessary abstraction layers.
+
+# 35. README AND DOCUMENTATION
+
+Create a genuinely comprehensive README.md.
+
+Do not write a two-paragraph README.
+
+The README must explain the actual implementation.
+
+Include:
+
+1. Product introduction.
+2. Main features.
+3. Screenshots section with clearly identified placeholders until screenshots exist.
+4. Technology stack.
+5. Architecture overview.
+6. Project structure.
+7. Prerequisites.
+8. Installation instructions.
+9. Local development instructions.
+10. Environment variable configuration.
+11. Supabase project setup.
+12. Database migration instructions.
+13. Database seeding instructions.
+14. Authentication configuration.
+15. Storage configuration.
+16. Demonstration mode instructions.
+17. Production mode instructions.
+18. API integration setup.
+19. Testing instructions.
+20. Security architecture.
+21. Deployment to Vercel.
+22. Deployment to Netlify.
+23. GitHub publication instructions.
+24. Troubleshooting.
+25. Known limitations.
+26. Future extension points.
+27. License.
+
+Provide complete instructions for someone using Windows and Visual Studio Code.
+
+Include exact terminal commands.
+
+Explain which commands must be run from the project root.
+
+Ensure the README reflects the actual files and implementation.
+
+Do not document imaginary features.
+
+Also include:
+
+- A proper .gitignore.
+- An appropriate open-source LICENSE, preferably MIT unless another license is more appropriate.
+- .env.example.
+- Database migrations.
+- A useful deployment configuration.
+
+# 36. GITHUB READINESS
+
+The project must be ready for GitHub.
+
+Before delivery:
+
+- Remove unnecessary files.
+- Exclude node_modules.
+- Exclude build output where appropriate.
+- Exclude environment files containing secrets.
+- Exclude local database credentials.
+- Exclude sensitive logs.
+- Ensure the repository contains no private credentials.
+
+Provide commands for:
+
+git init
+
+git add .
+
+git commit -m "Initial corporate expense management platform"
+
+git branch -M main
+
+git remote add origin YOUR_GITHUB_REPOSITORY_URL
+
+git push -u origin main
+
+Do not invent a GitHub repository URL.
+
+# 37. VERCEL AND NETLIFY DEPLOYMENT
+
+Deployment must be straightforward.
+
+Prepare the project for Vercel as the primary deployment target.
+
+Also support Netlify where compatible.
+
+Provide:
+
+- Correct build configuration.
+- Correct output configuration.
+- Environment variable documentation.
+- Route handling.
+- Server-side configuration.
+- Security headers.
+- Asset optimization.
+- Production build verification.
+
+Remember that the frontend hosting provider and the backend provider are separate.
+
+A Next.js deployment on Vercel or Netlify does not automatically provide a configured database.
+
+Supabase must be configured independently.
+
+Explain this accurately.
+
+Ensure production secrets are entered through the hosting provider's environment variable settings, not committed to GitHub.
+
+Test the production build locally.
+
+Never assume that a successful development server guarantees a successful production deployment.
+
+# 38. COMPREHENSIVE TESTING
+
+Testing is mandatory.
+
+Do not declare the application complete simply because it compiles.
+
+Implement and run tests for:
+
+## Authentication
+- Registration.
+- Login.
+- Logout.
+- Session handling.
+- Protected routes.
+- Unauthorized access.
+
+## Organization management
+- Organization creation.
+- Employee invitations.
+- Role assignment.
+- Organization switching.
+- Tenant isolation.
+
+## Expenses
+- Expense creation.
+- Expense editing.
+- Expense submission.
+- Receipt upload.
+- Approval.
+- Rejection.
+- Invalid submissions.
+
+## Approvals
+- Approval authorization.
+- Multi-level approval.
+- Duplicate approval prevention.
+- Approval history.
+
+## Budgets
+- Budget creation.
+- Budget calculations.
+- Utilization.
+- Alerts.
+
+## Reimbursements
+- Request creation.
+- Approval.
+- Payment simulation.
+- Status transitions.
+
+## Security
+- Unauthorized database access.
+- Cross-tenant access attempts.
+- Privilege escalation attempts.
+- File access permissions.
+- Sensitive information exposure.
+
+## User experience
+- Responsive layouts.
+- Empty states.
+- Loading states.
+- Error handling.
+- Form validation.
+- Keyboard navigation.
+
+Run:
+
+- TypeScript checks.
+- ESLint.
+- Unit tests.
+- Integration tests where configured.
+- Playwright tests.
+- Production build.
+
+Fix discovered errors rather than hiding them.
+
+Do not disable checks simply to make the build pass.
+
+Do not claim that an integration test or external service test passed when the required service was unavailable.
+
+Distinguish between passed, failed, and not executed.
+
+# 39. FINAL QUALITY AND PERFORMANCE AUDIT
+
+Before declaring the project finished, perform a complete audit.
+
+Ask yourself:
+
+- Does every navigation item work?
+- Does every button work?
+- Does every form submit correctly?
+- Are all financial values calculated correctly?
+- Are financial records stored properly?
+- Are permissions enforced on the server?
+- Is tenant isolation implemented?
+- Are receipt files private?
+- Are API secrets hidden?
+- Are database queries efficient?
+- Are empty states designed?
+- Are loading states designed?
+- Are errors handled?
+- Does the project work locally?
+- Does the production build work?
+- Can it be pushed to GitHub?
+- Can it be deployed to Vercel?
+- Can it be deployed to Netlify?
+- Is the README accurate?
+- Are migrations included?
+- Are there any unnecessary dependencies?
+- Are there any known security vulnerabilities?
+- Are simulated financial operations clearly identified?
+
+Do not sacrifice correctness for visual appearance.
+
+Do not sacrifice security for convenience.
+
+Do not sacrifice performance for unnecessary animations.
+
+Do not sacrifice maintainability for clever code.
+
+Do not sacrifice financial integrity for a more impressive demonstration.
+
+# 40. IMPLEMENTATION INSTRUCTIONS — BUILD EVERYTHING IN ONE CONTINUOUS PROJECT
+
+This is particularly important.
+
+I do NOT want you to stop after Phase 1 and ask me whether to continue.
+
+I want you to build the complete project in one continuous development effort.
+
+Use your judgment to determine the best implementation order.
+
+Take as much time as you reasonably can within the available environment.
+
+Do not rush through implementation.
+
+Do not omit major features merely to finish faster.
+
+Work systematically.
+
+Your development process should be:
+
+1. Inspect the available development environment.
+2. Establish the complete architecture.
+3. Check dependency compatibility.
+4. Initialize the project.
+5. Implement the design system.
+6. Build the application shell.
+7. Implement authentication.
+8. Implement organization management.
+9. Implement the database schema and migrations.
+10. Implement backend services.
+11. Implement role-based access control.
+12. Implement all major application modules.
+13. Implement financial business logic.
+14. Implement file storage.
+15. Implement integrations and development adapters.
+16. Implement analytics and reporting.
+17. Implement notifications.
+18. Implement security controls.
+19. Implement responsive interfaces.
+20. Implement automated tests.
+21. Optimize performance.
+22. Run production builds.
+23. Fix all discovered issues.
+24. Complete documentation.
+25. Prepare GitHub and deployment configurations.
+
+Continue working until the available implementation is complete.
+
+If you encounter a limitation, do not abandon the project.
+
+Find the safest practical alternative.
+
+For example:
+
+If external authentication credentials are unavailable, implement the authentication architecture and a clearly separated development alternative.
+
+If payment credentials are unavailable, implement the payment adapter and a clearly labeled simulation.
+
+If card issuance is unavailable, implement the card management system with simulated cards.
+
+If OCR is unavailable, implement manual receipt entry and an OCR integration interface.
+
+If email credentials are unavailable, implement the notification system and email adapter without claiming external email delivery.
+
+Do not create insecure shortcuts to bypass these limitations.
+
+# 41. STRICT DEVELOPMENT RULES
+
+Follow these instructions throughout development.
+
+**RULE 1 — WRITE CLEAN CODE**
+
+Write professional, readable, maintainable TypeScript.
+
+Use meaningful names.
+
+Avoid unnecessary complexity.
+
+Avoid duplicated logic.
+
+Avoid enormous components.
+
+Avoid unnecessary abstractions.
+
+**RULE 2 — NO CARELESS HARDCODING**
+
+Use configuration, database records, environment variables, and centralized definitions.
+
+Never hardcode secrets.
+
+Never hardcode financial business rules across multiple components.
+
+**RULE 3 — COMPLETE FUNCTIONALITY**
+
+Every important feature must actually work.
+
+Do not create empty placeholder pages and claim the module is finished.
+
+**RULE 4 — DO NOT GUESS ABOUT APIS**
+
+Ask me when an external API, paid service, or credential is genuinely necessary.
+
+Do not invent credentials.
+
+Do not require unnecessary paid services.
+
+**RULE 5 — PRESERVE FINANCIAL INTEGRITY**
+
+Use proper financial data types, server-side calculations, authorization, and transaction handling.
+
+**RULE 6 — SECURITY FIRST**
+
+Never expose private information.
+
+Never expose backend secrets.
+
+Never trust the frontend as the sole authorization layer.
+
+**RULE 7 — WORK LOCALLY**
+
+Ensure I can open the project in VS Code and run it using the documented instructions.
+
+**RULE 8 — DEPLOYMENT READINESS**
+
+Keep the project compatible with GitHub, Vercel, and Netlify as applicable.
+
+**RULE 9 — VERIFY BEFORE FINISHING**
+
+Run actual checks.
+
+Fix discovered problems.
+
+Do not hide warnings or errors.
+
+**RULE 10 — BE HONEST**
+
+Tell me exactly what works, what is simulated, what needs external credentials, and what remains incomplete.
+
+Do not claim that the application is production-ready for real financial transactions until the required providers, security reviews, compliance requirements, and operational controls have actually been completed.
+
+# 42. DEFINITION OF COMPLETE
+
+The project should be considered implemented only when it contains:
+
+- An original enterprise-grade brand.
+- A complete professional dashboard.
+- A functional application navigation system.
+- Authentication architecture.
+- Organization management.
+- Multi-tenant database architecture.
+- Employee and role management.
+- Expense management.
+- Receipt uploads and storage.
+- Approval workflows.
+- Corporate card management.
+- Transaction management.
+- Reimbursements.
+- Budget management.
+- Purchase requests.
+- Vendor management.
+- Bill management.
+- Financial reports.
+- Analytics.
+- Policy management.
+- Notifications.
+- Audit logs.
+- Secure backend operations.
+- Database migrations.
+- Demonstration mode.
+- Production configuration.
+- API integration architecture.
+- Responsive design.
+- Accessibility.
+- Testing.
+- Performance optimization.
+- Security controls.
+- Comprehensive README.
+- GitHub-ready repository.
+- Vercel deployment preparation.
+- Netlify deployment preparation.
+
+The actual level of completion of each item must be reported honestly.
+
+# FINAL DIRECTIVE
+
+I want you to build an exceptional product.
+
+Think beyond a typical expense tracker.
+
+Think about how real finance teams work, how organizations control money, how employees submit expenses, how managers approve spending, how finance administrators monitor budgets, and how auditors review financial activity.
+
+Make intelligent product decisions.
+
+Design every screen with care.
+
+Write clean, pure, maintainable code.
+
+Use appropriate architecture.
+
+Make the application lightweight.
+
+Make it secure by design.
+
+Make it scalable.
+
+Make it easy to maintain.
+
+Make it easy to extend.
+
+Make it easy to run locally.
+
+Make it easy to publish to GitHub.
+
+Make it easy to deploy.
+
+Make it feel like a genuine enterprise financial product.
+
+I would rather have fewer features implemented correctly than dozens of impressive-looking but broken features. However, your goal is to implement all the major features described above, not use this principle as an excuse to omit them.
+
+Take the time necessary to reason, implement, test, correct, and polish.
+
+Do not stop at a design proposal.
+
+Do not stop at a frontend prototype.
+
+Do not stop at an unfinished backend.
+
+Build the complete application in one continuous effort.
+
+If you genuinely need an API key, paid service, external account, or decision from me, explain precisely what is needed and why. Otherwise, make the best technical decisions yourself.
+
+**Your ultimate objective is to deliver a beautiful, genuinely functional, secure, lightweight, professionally engineered corporate expense management platform that I can open in VS Code, run locally, push to GitHub, and prepare for deployment to Vercel or Netlify without unnecessary complications.**
+
+BEGIN BUILDING THE COMPLETE APPLICATION NOW.
